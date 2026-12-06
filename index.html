@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Da Roça Cafés Especiais | Café especial para todo o Brasil</title>
+<meta name="description" content="Café especial 100% arábica do Sul de Minas, torra média, em grãos ou moído. Pacote de 250 g com envio para todo o Brasil.">
+<meta property="og:title" content="Da Roça Cafés Especiais">
+<meta property="og:description" content="Do nosso campo para o seu dia. Café especial em grãos ou moído.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#29170F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cafe:#29170F;--bege:#F5EBDD;--ouro:#D5A52E;--terra:#B85A22;--verde:#39452C;
+--bg:#F5EBDD;--fg:#29170F;--muted:#6b5445;--line:rgba(41,23,15,.2);
+--serif:"Fraunces",Georgia,"Times New Roman",serif;--sans:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b0f09;--fg:#F5EBDD;--muted:#c9b8a4;--line:rgba(245,235,221,.22)}}
+:root[data-theme="dark"]{--bg:#1b0f09;--fg:#F5EBDD;--muted:#c9b8a4;--line:rgba(245,235,221,.22)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 4.5rem)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 1.0625rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--cafe);z-index:60}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;margin:0;letter-spacing:-.01em}
+p{margin:0 0 1rem;max-width:62ch}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:0 2rem;border:0;border-radius:2px;background:var(--ouro);color:var(--cafe);font-weight:600;letter-spacing:.06em;text-decoration:none}
+.btn:hover{background:#e3b640}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.btn.alt{background:transparent;border:1.5px solid currentColor;color:inherit}
+.lnk{background:none;border:0;padding:.25rem 0;text-decoration:underline;color:var(--muted)}
+/* topo */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--cafe);color:var(--bege)}
+.top .wrap{display:flex;align-items:center;gap:1rem;min-height:4.25rem}
+.logo{font:600 1.4rem var(--serif);text-decoration:none;color:var(--bege);margin-right:auto}
+.logo small{display:block;font:500 .68rem var(--sans);letter-spacing:.14em;color:var(--ouro);margin-top:-.2rem}
+.nav{display:flex;gap:1.75rem}
+.nav a{text-decoration:none;padding:.5rem 0;font-weight:500}
+.nav a:hover{color:var(--ouro)}
+.ic{position:relative;display:grid;place-items:center;width:3rem;height:3rem;background:none;border:0;color:var(--bege)}
+.ic svg{width:1.6rem;height:1.6rem}
+#count{position:absolute;top:.2rem;right:.1rem;min-width:1.25rem;height:1.25rem;padding:0 .3rem;border-radius:1rem;background:var(--terra);color:#fff;font:600 .75rem/1.25rem var(--sans);text-align:center}
+#menu{display:none}
+@media (max-width:760px){#menu{display:grid}.nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:var(--cafe);padding:.5rem 1.25rem 1rem;border-top:1px solid rgba(245,235,221,.15)}.nav.open{display:flex}.nav a{padding:.9rem 0;font-size:1.1rem}}
+/* hero */
+.hero{background:var(--cafe);color:var(--bege);padding:clamp(2.5rem,7vw,6rem) 0 clamp(3rem,8vw,7rem);overflow:hidden}
+.hero .wrap{display:grid;gap:2.5rem;align-items:center}
+@media (min-width:860px){.hero .wrap{grid-template-columns:1.05fr .95fr}}
+.hero h1{font-size:clamp(2.8rem,8vw,5.6rem);font-weight:600}
+.hero p{font-size:1.2rem;margin:1.5rem 0 2.25rem;color:#e6d6c0}
+.cup{width:min(100%,30rem);justify-self:center;display:block}
+@media (prefers-reduced-motion:no-preference){
+.cup .swirl{transform-origin:200px 200px;animation:turn 2.4s cubic-bezier(.2,.7,.2,1) both}
+.cup .all{animation:rise 1.2s ease-out both}
+@keyframes turn{from{transform:rotate(-140deg);opacity:0}to{transform:none;opacity:1}}
+@keyframes rise{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}}
+/* seções */
+section{padding:clamp(3.5rem,9vw,7rem) 0}
+h2{font-size:clamp(2rem,5vw,3.4rem)}
+.intro .wrap{display:grid;gap:2.5rem}
+@media (min-width:860px){.intro .wrap{grid-template-columns:1.2fr 1fr;gap:5rem}}
+.intro h2{margin-bottom:1.5rem}
+dl.fatos{margin:0;display:grid;gap:1.1rem;align-content:center}
+dl.fatos div{border-left:3px solid var(--ouro);padding-left:1.1rem}
+dt{font:600 .9rem var(--sans);color:var(--muted)}
+dd{margin:0;font:600 1.6rem var(--serif)}
+.loja{background:var(--cafe);color:var(--bege)}
+.loja .wrap{display:grid;gap:2.5rem;align-items:center}
+@media (min-width:860px){.loja .wrap{grid-template-columns:.9fr 1.1fr;gap:5rem}}
+.pack{background:var(--verde);border-radius:4px;padding:2.5rem;display:grid;place-items:center}
+.pack svg{width:min(15rem,70%);height:auto}
+.loja h2{margin-bottom:.75rem}
+.preco{font:600 2rem var(--serif);color:var(--ouro);margin:1rem 0 .25rem}
+.opts{display:flex;gap:.75rem;flex-wrap:wrap;margin:1.25rem 0}
+.opts button{flex:1 1 9rem;min-height:3.25rem;padding:0 1rem;background:transparent;border:1.5px solid rgba(245,235,221,.4);border-radius:2px;font-weight:500;color:var(--bege)}
+.opts button[aria-checked="true"]{border-color:var(--ouro);background:rgba(213,165,46,.16);color:var(--ouro);font-weight:600}
+.row{display:flex;gap:1rem;flex-wrap:wrap;align-items:center}
+.qty{display:inline-flex;align-items:center;border:1.5px solid currentColor;border-radius:2px}
+.qty button{width:3rem;height:3rem;background:none;border:0;font-size:1.25rem}
+.qty output{min-width:2.25rem;text-align:center;font-weight:600}
+.dif{background:var(--verde);color:var(--bege)}
+.dif ul{list-style:none;margin:2.5rem 0 0;padding:0;display:grid;gap:2rem 3rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))}
+.dif li{border-top:1px solid var(--ouro);padding-top:1.25rem}
+.dif h3{font-size:1.5rem;margin-bottom:.5rem}
+.dif p{color:#dfd6c4;margin:0}
+.hist .wrap{display:grid;gap:2.5rem}
+@media (min-width:860px){.hist .wrap{grid-template-columns:1fr 1fr;gap:5rem;align-items:center}}
+.hist h2{margin-bottom:1.5rem}
+.campo{width:100%;height:auto;border-radius:4px;background:var(--verde)}
+footer{background:var(--cafe);color:var(--bege);padding:4rem 0 3rem}
+footer .wrap{display:grid;gap:2.5rem}
+@media (min-width:860px){footer .wrap{grid-template-columns:1.3fr 1fr 1fr}}
+footer h3{font-size:1.2rem;margin-bottom:.75rem;color:var(--ouro)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+footer a,footer .lnk{color:var(--bege);text-decoration:none;padding:.35rem 0;display:inline-block;text-align:left}
+footer .lnk{text-decoration:underline}
+/* carrinho */
+#veil{position:fixed;inset:0;background:rgba(20,10,5,.6);opacity:0;pointer-events:none;transition:opacity .25s;z-index:70}
+#veil.on{opacity:1;pointer-events:auto}
+#cart{position:fixed;top:0;right:0;bottom:0;width:min(26rem,100%);background:var(--bg);color:var(--fg);z-index:80;display:flex;flex-direction:column;transform:translateX(100%);transition:transform .3s;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);visibility:hidden}
+#cart.on{transform:none;visibility:visible}
+#cart header{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.25rem;border-bottom:1px solid var(--line)}
+#cart h2{font-size:1.5rem}
+#items{list-style:none;margin:0;padding:0 1.25rem;overflow:auto;flex:1}
+.it{display:grid;grid-template-columns:4rem 1fr auto;gap:.9rem;padding:1.1rem 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.it span{display:block;color:var(--muted)}
+.it .r{text-align:right;display:grid;align-content:space-between;justify-items:end}
+.it .qty{margin-top:.5rem}.it .qty button{width:2.5rem;height:2.5rem}
+.thumb{width:4rem;height:5.2rem;background:var(--verde);border-radius:3px;padding:.3rem}
+.empty{padding:2rem 0;color:var(--muted)}
+.foot{padding:1rem 1.25rem 1.25rem;border-top:1px solid var(--line)}
+.cepbox{display:flex;gap:.5rem;margin-bottom:.5rem}
+.cepbox input,.fld input,.fld select{width:100%;min-height:3rem;padding:0 .8rem;border:1.5px solid var(--line);border-radius:2px;background:transparent;color:inherit;font:inherit}
+.cepbox .btn{min-height:3rem;padding:0 1rem;letter-spacing:0;background:var(--cafe);color:var(--bege)}
+.note{font-size:.9rem;color:var(--muted);margin:.4rem 0}
+.ship{display:grid;gap:.4rem;margin:.5rem 0}
+.ship label{display:flex;gap:.6rem;padding:.6rem;border:1.5px solid var(--line);border-radius:2px;font-size:.92rem}
+.tot{display:flex;justify-content:space-between;padding:.2rem 0}
+.tot.g{font:600 1.3rem var(--serif);border-top:1px solid var(--line);margin-top:.5rem;padding-top:.7rem}
+.foot .btn{width:100%;margin-top:.8rem;background:var(--cafe);color:var(--bege)}
+dialog{border:0;border-radius:4px;padding:0;background:var(--bg);color:var(--fg);width:min(40rem,calc(100% - 1.5rem));max-height:calc(100% - 2rem)}
+dialog::backdrop{background:rgba(20,10,5,.65)}
+.dlg{padding:1.5rem}
+.dlg h2{font-size:1.8rem;margin-bottom:1rem}
+.grid2{display:grid;gap:.9rem;grid-template-columns:1fr 1fr}
+.fld{display:grid;gap:.3rem;font-size:.9rem;font-weight:500}
+.fld.w{grid-column:1/-1}
+.pay{display:grid;gap:.5rem;margin:1.25rem 0}
+.pay label{display:flex;gap:.7rem;align-items:center;padding:.8rem;border:1.5px solid var(--line);border-radius:2px}
+#toast{position:fixed;left:50%;bottom:calc(1.25rem + env(safe-area-inset-bottom,0px));transform:translateX(-50%);max-width:min(30rem,calc(100% - 2rem));background:var(--cafe);color:var(--bege);padding:.9rem 1.2rem;border-radius:3px;z-index:100;font-size:.95rem;border-left:4px solid var(--ouro)}
+#toast[hidden]{display:none}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="bag" viewBox="0 0 120 160"><rect x="14" y="30" width="92" height="122" rx="5" fill="#C49A6C"/><rect x="14" y="14" width="92" height="22" rx="3" fill="#B2865A"/><rect x="28" y="60" width="64" height="62" rx="3" fill="#F5EBDD"/><rect x="28" y="60" width="64" height="4" fill="#D5A52E"/><text x="60" y="88" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="13" font-weight="600" fill="#29170F">Da Roça</text><text x="60" y="102" text-anchor="middle" font-family="Figtree,Arial,sans-serif" font-size="7" fill="#B85A22">CAFÉ ESPECIAL</text><text x="60" y="115" text-anchor="middle" font-family="Figtree,Arial,sans-serif" font-size="8" font-weight="600" fill="#29170F">250 g</text></symbol></svg>
+
+<header class="top"><div class="wrap">
+<a class="logo" href="#inicio">Da Roça<small>CAFÉS ESPECIAIS</small></a>
+<nav class="nav" id="nav" aria-label="Principal"><a href="#inicio">Início</a><a href="#historia">Nossa história</a><a href="#loja">Nossa loja</a><a href="#contato">Contato</a></nav>
+<button class="ic" id="menu" aria-label="Abrir menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<button class="ic" id="open" aria-label="Abrir carrinho"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11H6.2L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span id="count" hidden>0</span></button>
+</div></header>
+
+<main>
+<section class="hero" id="inicio"><div class="wrap">
+<div><h1>Do nosso campo para o seu dia.</h1>
+<p>Descubra a experiência de um verdadeiro café especial. Da origem à sua xícara.</p>
+<a class="btn" href="#loja">COMPRE AGORA</a></div>
+<svg class="cup" viewBox="0 0 400 400" role="img" aria-label="Xícara de café especial vista de cima, sobre um pires, com grãos ao lado">
+<defs><radialGradient id="cf" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#2a170d"/><stop offset=".62" stop-color="#4a2814"/><stop offset=".9" stop-color="#8a4a22"/><stop offset="1" stop-color="#B85A22"/></radialGradient>
+<g id="gr"><ellipse rx="17" ry="11" fill="#4b2a17"/><path d="M-15 0Q0 -5 15 0" stroke="#1e0f08" stroke-width="2" fill="none"/></g></defs>
+<g class="all"><circle cx="200" cy="205" r="190" fill="#000" opacity=".25"/>
+<circle cx="200" cy="200" r="190" fill="#F5EBDD"/><circle cx="200" cy="200" r="168" fill="none" stroke="#D5A52E" stroke-width="1.5" opacity=".7"/>
+<rect x="300" y="178" width="76" height="44" rx="22" fill="#E9DAC4"/><rect x="318" y="190" width="40" height="20" rx="10" fill="#F5EBDD"/>
+<circle cx="200" cy="200" r="128" fill="#EADBC5"/><circle cx="200" cy="200" r="112" fill="#fbf4e8"/>
+<circle cx="200" cy="200" r="98" fill="url(#cf)"/>
+<g class="swirl" fill="none" stroke-linecap="round"><path d="M200 200c14-16 40-8 38 18s-34 40-60 22-14-58 18-66 70 12 64 52" stroke="#D5A52E" stroke-width="5" opacity=".75"/><path d="M200 200c-8 10-4 22 8 22" stroke="#F5EBDD" stroke-width="3" opacity=".5"/></g>
+<use href="#gr" transform="translate(62 318) rotate(-25)"/><use href="#gr" transform="translate(96 340) rotate(40)"/><use href="#gr" transform="translate(46 286) rotate(70)"/></g></svg>
+</div></section>
+
+<section class="intro"><div class="wrap">
+<div><h2>Muito mais que café. Uma experiência.</h2>
+<p>A Da Roça leva para a sua xícara o que o campo tem de melhor. Cada pacote carrega o cuidado de quem planta, colhe e seleciona o grão pensando em quem vai prepará-lo.</p>
+<p>Do Sul de Minas, o nosso café é 100% arábica, de torra média, com sabor equilibrado e aconchegante. Qualidade que você percebe no primeiro gole.</p></div>
+<dl class="fatos"><div><dt>Origem</dt><dd>Sul de Minas</dd></div><div><dt>Variedade</dt><dd>100% arábica</dd></div><div><dt>Torra</dt><dd>Média</dd></div></dl>
+</div></section>
+
+<section class="loja" id="loja"><div class="wrap">
+<div class="pack"><svg viewBox="0 0 120 160" role="img" aria-label="Pacote de café Da Roça de 250 g"><use href="#bag"/></svg></div>
+<div><h2>Café Especial Da Roça</h2>
+<p>Pacote de 250 g. Escolha entre grãos para moer na hora ou café já moído, pronto para o seu coador.</p>
+<div class="preco">R$ 35,00</div><div class="note" style="color:#c9b8a4">por pacote de 250 g</div>
+<div class="opts" role="radiogroup" aria-label="Tipo de café"><button role="radio" aria-checked="true" data-v="graos">Em grãos</button><button role="radio" aria-checked="false" data-v="moido">Moído</button></div>
+<div class="row"><div class="qty"><button id="qm" aria-label="Diminuir quantidade">−</button><output id="qv">1</output><button id="qp" aria-label="Aumentar quantidade">+</button></div><button class="btn" id="add">ADICIONAR AO CARRINHO</button></div>
+</div></div></section>
+
+<section class="dif"><div class="wrap"><h2>Cuidado em cada etapa</h2>
+<ul><li><h3>Café especial</h3><p>100% arábica, de torra média, com sabor equilibrado.</p></li><li><h3>Seleção cuidadosa</h3><p>Cada lote é escolhido com atenção antes de chegar ao pacote.</p></li><li><h3>Qualidade da origem à xícara</h3><p>Do Sul de Minas até o seu coador, sem perder o cuidado.</p></li><li><h3>Envio para todo o Brasil</h3><p>Saímos de Santos, em São Paulo, e entregamos no seu CEP.</p></li></ul></div></section>
+
+<section class="hist" id="historia"><div class="wrap">
+<div><h2>Nossa história</h2>
+<p>A Da Roça nasceu da vontade de contar, em cada xícara, a história do campo: o plantio paciente, a colheita no tempo certo e as mãos que cuidam do grão até ele chegar à sua mesa.</p>
+<p>Somos de Santos e levamos esse café para todo o Brasil. Acreditamos que um bom café é um jeito simples de tornar o dia mais acolhedor.</p></div>
+<svg class="campo" viewBox="0 0 400 300" role="img" aria-label="Fileiras de cafezal em uma encosta"><g fill="none" stroke-linecap="round"><path d="M0 70Q100 30 200 60T400 40" stroke="#D5A52E" stroke-width="2" opacity=".8"/><path d="M0 110Q100 70 200 100T400 80M0 150Q100 110 200 140T400 120M0 190Q100 150 200 180T400 160M0 230Q100 190 200 220T400 200M0 270Q100 230 200 260T400 240" stroke="#8fa070" stroke-width="10" opacity=".55"/><path d="M0 110Q100 70 200 100T400 80M0 190Q100 150 200 180T400 160" stroke="#B85A22" stroke-width="2" stroke-dasharray="1 14" opacity=".9"/></g></svg>
+</div></section>
+</main>
+
+<footer id="contato"><div class="wrap">
+<div><div class="logo" style="font-size:1.8rem">Da Roça</div><p style="margin-top:.5rem">Do nosso campo para o seu dia.<br>Santos, São Paulo. Entrega para todo o Brasil.</p></div>
+<div><h3>Fale com a gente</h3><ul><li><a href="https://instagram.com/da.roca_cafe" target="_blank" rel="noopener">Instagram @da.roca_cafe</a></li><li><button class="lnk" data-wa>WhatsApp</button></li></ul></div>
+<div><h3>Informações</h3><ul><li><button class="lnk" data-pol="priv">Política de privacidade</button></li><li><button class="lnk" data-pol="troca">Troca e devolução</button></li><li><button class="lnk" data-pol="ent">Informações de entrega</button></li></ul></div>
+</div></footer>
+
+<div id="veil"></div>
+<aside id="cart" aria-label="Carrinho" aria-hidden="true">
+<header><h2>Seu carrinho</h2><button class="ic" id="close" aria-label="Fechar carrinho" style="color:inherit">✕</button></header>
+<ul id="items"></ul>
+<div class="foot">
+<div class="cepbox"><input id="cep" inputmode="numeric" maxlength="9" placeholder="CEP para o frete" aria-label="CEP"><button class="btn" id="calc">Calcular</button></div>
+<div class="note" id="cepmsg"></div><div class="ship" id="opts"></div>
+<div class="tot"><span>Subtotal</span><span id="sub"></span></div>
+<div class="tot"><span>Frete</span><span id="frete"></span></div>
+<div class="tot g"><span id="tl">Total</span><span id="total"></span></div>
+<button class="btn" id="go">IR PARA O PAGAMENTO</button>
+</div></aside>
+
+<dialog id="co"><div class="dlg"><h2>Finalizar pedido</h2>
+<form id="form"><div class="grid2">
+<label class="fld w">Nome completo<input name="nome" required autocomplete="name"></label>
+<label class="fld">E-mail<input name="email" type="email" required autocomplete="email"></label>
+<label class="fld">Telefone<input name="tel" type="tel" required autocomplete="tel"></label>
+<label class="fld">CEP<input name="cep" id="fcep" required inputmode="numeric" maxlength="9" autocomplete="postal-code"></label>
+<label class="fld">Número<input name="numero" required></label>
+<label class="fld w">Endereço<input name="endereco" required autocomplete="address-line1"></label>
+<label class="fld">Complemento<input name="compl"></label>
+<label class="fld">Cidade<input name="cidade" required autocomplete="address-level2"></label>
+<label class="fld w">Estado<select name="uf" required><option value="">Selecione</option><option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option><option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option><option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option><option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option><option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option><option>SE</option><option>TO</option></select></label></div>
+<p class="note">Você escolhe Pix, cartão de débito ou cartão de crédito (com as parcelas disponíveis) na página segura do Mercado Pago. Esta loja não recebe nem guarda dados de cartão. O frete será combinado com você após a compra.</p>
+<div class="tot g"><span>Total do pedido</span><span id="ctotal"></span></div>
+<p class="note" id="conote" role="status"></p>
+<div class="row"><button class="btn" type="submit" style="background:var(--cafe);color:var(--bege)">PAGAR COM MERCADO PAGO</button><button class="btn alt" type="button" id="cclose">Voltar ao carrinho</button></div>
+</form></div></dialog>
+
+<dialog id="pol"><div class="dlg"><h2 id="pt"></h2><div id="pb"></div><button class="btn alt" id="pclose" style="margin-top:1rem">Fechar</button></div></dialog>
+<div id="toast" role="status" hidden></div>
+
+<script>
+/* Configuração: preencha quando o servidor (Mercado Pago e Melhor Envio) estiver no ar */
+const CONFIG={apiBase:location.origin,shipping:false,whatsapp:""}; /* shipping: true quando a rota do Melhor Envio existir */
+const PRICE=3500,NAMES={graos:"Em grãos",moido:"Moído"};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const brl=c=>(c/100).toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+let cart=[],ship=null,variant="graos",qty=1,tt;
+try{cart=JSON.parse(localStorage.getItem("daroca-cart")||"[]")}catch(e){}
+const save=()=>{try{localStorage.setItem("daroca-cart",JSON.stringify(cart))}catch(e){}};
+function toast(m){const t=$("#toast");t.textContent=m;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,5000)}
+const POL={priv:["Política de privacidade","Usamos seus dados apenas para processar o pedido, calcular a entrega e falar com você sobre a compra. Não guardamos dados de cartão: o pagamento acontece no ambiente do Mercado Pago. Texto-base, a ser revisado antes de publicar."],
+troca:["Troca e devolução","Em compras feitas pela internet, você pode desistir em até 7 dias após o recebimento, conforme o Código de Defesa do Consumidor. Se o produto chegar com problema, fale com a gente pelo WhatsApp. Texto-base, a ser revisado antes de publicar."],
+ent:["Informações de entrega","Enviamos de Santos, São Paulo, para todo o Brasil. O valor e o prazo aparecem no carrinho depois que você informa o CEP. Texto-base, a ser revisado antes de publicar."]};
+const total=()=>cart.reduce((a,i)=>a+i.q*PRICE,0)+(ship?ship.price:0);
+function render(){
+const n=cart.reduce((a,i)=>a+i.q,0),sub=cart.reduce((a,i)=>a+i.q*PRICE,0);
+$("#count").textContent=n;$("#count").hidden=!n;
+$("#items").innerHTML=cart.length?cart.map((i,k)=>`<li class="it"><svg class="thumb" viewBox="0 0 120 160" aria-hidden="true"><use href="#bag"/></svg><div><b>Café Especial Da Roça 250 g</b><span>${NAMES[i.v]}</span><span>${brl(PRICE)} cada</span><div class="qty"><button aria-label="Diminuir" data-a="dec" data-k="${k}">−</button><output>${i.q}</output><button aria-label="Aumentar" data-a="inc" data-k="${k}">+</button></div></div><div class="r"><b>${brl(i.q*PRICE)}</b><button class="lnk" data-a="rm" data-k="${k}">Remover</button></div></li>`).join(""):'<li class="empty">Seu carrinho está vazio. Escolha um café para começar.</li>';
+$("#sub").textContent=brl(sub);
+$("#frete").textContent=ship?`${brl(ship.price)} (${ship.name}, ${ship.days})`:"A calcular";
+$("#tl").textContent=ship?"Total":"Total sem frete";
+$("#total").textContent=$("#ctotal").textContent=brl(total());
+$("#go").disabled=!cart.length;
+}
+function setCart(on){$("#cart").classList.toggle("on",on);$("#veil").classList.toggle("on",on);$("#cart").setAttribute("aria-hidden",!on)}
+$("#open").onclick=()=>{setCart(true);$("#close").focus()};$("#close").onclick=$("#veil").onclick=()=>setCart(false);
+$("#menu").onclick=()=>{const o=$("#nav").classList.toggle("open");$("#menu").setAttribute("aria-expanded",o)};
+$$("#nav a").forEach(a=>a.onclick=()=>$("#nav").classList.remove("open"));
+$$(".opts button").forEach(b=>b.onclick=()=>{variant=b.dataset.v;$$(".opts button").forEach(x=>x.setAttribute("aria-checked",x===b))});
+$("#qm").onclick=()=>{qty=Math.max(1,qty-1);$("#qv").textContent=qty};$("#qp").onclick=()=>{qty=Math.min(99,qty+1);$("#qv").textContent=qty};
+$("#add").onclick=()=>{const f=cart.find(i=>i.v===variant);f?f.q=Math.min(99,f.q+qty):cart.push({v:variant,q:qty});ship=null;$("#opts").innerHTML="";save();render();toast(`${qty} pacote(s) ${NAMES[variant].toLowerCase()} no carrinho.`);qty=1;$("#qv").textContent=1};
+$("#items").onclick=e=>{const b=e.target.closest("[data-a]");if(!b)return;const i=cart[+b.dataset.k];if(b.dataset.a==="inc")i.q=Math.min(99,i.q+1);if(b.dataset.a==="dec")i.q--;if(b.dataset.a==="rm"||i.q<1)cart.splice(+b.dataset.k,1);ship=null;$("#opts").innerHTML="";save();render()};
+$("#calc").onclick=async()=>{
+const cep=$("#cep").value.replace(/\D/g,""),m=$("#cepmsg");
+if(cep.length!==8){m.textContent="Digite um CEP com 8 números.";return}
+if(!cart.length){m.textContent="Adicione um café ao carrinho primeiro.";return}
+if(!CONFIG.shipping){m.textContent="O frete por CEP depende da integração com o Melhor Envio, que ainda não está ativa nesta loja.";return}
+m.textContent="Calculando…";
+try{const r=await fetch(`${CONFIG.apiBase}/api/shipping?cep=${cep}&qty=${cart.reduce((a,i)=>a+i.q,0)}`);if(!r.ok)throw 0;const o=await r.json();
+m.textContent=o.length?"Escolha uma opção de entrega:":"Nenhuma opção disponível para este CEP.";
+$("#opts").innerHTML=o.map((x,k)=>`<label><input type="radio" name="sh" value="${k}"> ${x.name}: ${brl(x.price)}, ${x.days}</label>`).join("");
+$("#opts").onchange=e=>{ship=o[+e.target.value];$("#fcep").value=$("#cep").value;render()}}catch(e){m.textContent="Não foi possível calcular o frete agora. Tente novamente."}};
+$("#go").onclick=()=>{$("#fcep").value=$("#cep").value;$("#conote").textContent="";setCart(false);$("#co").showModal()};
+$("#cclose").onclick=()=>{$("#co").close();setCart(true)};
+$("#form").onsubmit=async e=>{e.preventDefault();const n=$("#conote");
+if(CONFIG.shipping&&!ship){n.textContent="Calcule o frete no carrinho antes de pagar.";return}
+n.textContent="Criando seu pedido…";
+const btn=e.target.querySelector("[type=submit]");btn.disabled=true;
+try{const r=await fetch(CONFIG.apiBase+"/api/orders",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({customer:Object.fromEntries(new FormData(e.target)),items:cart.map(i=>({v:i.v,q:i.q}))})});
+let j={};try{j=await r.json()}catch(_){}
+if(!r.ok||!j.checkoutUrl){n.textContent=(j.error||"O servidor não respondeu como esperado.")+" (código: "+(j.code||"HTTP-"+r.status)+")";btn.disabled=false;return}
+location.href=j.checkoutUrl}catch(x){n.textContent="Sem conexão com o servidor. Verifique a internet e tente de novo. (código: REDE)";btn.disabled=false}};
+$$("[data-wa]").forEach(b=>b.onclick=()=>{if(!CONFIG.whatsapp){toast("O número de WhatsApp ainda não foi configurado nesta loja.");return}open("https://wa.me/"+CONFIG.whatsapp,"_blank","noopener")});
+$$("[data-pol]").forEach(b=>b.onclick=()=>{const p=POL[b.dataset.pol];$("#pt").textContent=p[0];$("#pb").innerHTML="<p>"+p[1]+"</p>";$("#pol").showModal()});
+$("#pclose").onclick=()=>$("#pol").close();
+$("#cep").oninput=e=>{let v=e.target.value.replace(/\D/g,"").slice(0,8);e.target.value=v.length>5?v.slice(0,5)+"-"+v.slice(5):v};
+document.onkeydown=e=>{if(e.key==="Escape")setCart(false)};
+render();
+</script>
+</body>
+</html>
